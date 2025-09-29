@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aman's Portfolio</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="fade-in">👋 Hi, I'm Aman</h1>
+      <p class="fade-in delay-1">Web Developer | Designer | Coder</p>
+    </header>
+
+    <nav class="button-group fade-in delay-2">
+      <button onclick="scrollToSection('projects')">Projects</button>
+      <button onclick="scrollToSection('skills')">Skills</button>
+      <button onclick="scrollToSection('contact')">Contact</button>
+    </nav>
+
+    <section id="projects" class="fade-in delay-3">
+      <h2>💼 Projects</h2>
+      <ul>
+        <li><strong>Portfolio Website</strong> – Personal showcase</li>
+        <li><strong>To-Do App</strong> – Task manager</li>
+        <li><strong>Weather App</strong> – Real-time weather updates</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="fade-in delay-4">
+      <h2>🛠 Skills</h2>
+      <p>HTML, CSS, JavaScript, Python, Flask, SQL</p>
+    </section>
+
+    <section id="contact" class="fade-in delay-5">
+      <h2>📫 Contact</h2>
+      <p>Email: aman@example.com</p>
+      <p>GitHub: <a href="https://github.com/aman" target="_blank">github.com/aman</a></p>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
